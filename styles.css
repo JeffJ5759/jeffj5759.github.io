@@ -1,0 +1,156 @@
+/* 
+AI Disclosure: Several images used in this project, specifically within this prototype, were generated with the use of Midjourney v8 (Midjourney, Inc., 2026). 
+These images do not depict any real people, places, or events.   
+*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4FAF9;
+    color: #1C2B2B;
+}
+
+.navbar {
+    background-color: #0E4749
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.btn-hero {
+    background-color: #FF7A59;
+    color: #ffffff;
+}  
+
+.btn-hero:hover {
+    background-color: #E25F3F;
+    color: #ffffff;
+}
+
+.hero-carousel {
+    height: 450px;
+}
+
+.hero-carousel .carousel,
+.hero-carousel .carousel-inner,
+.hero-carousel .carousel-item {
+    height: 450px;
+}
+
+.hero-content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.slide-1 {
+    background-image: linear-gradient(rgba(14,71,73,0.55), rgba(14,71,73,0.55)), url("/imgs/BeachHotel_MJ.png");
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+}
+.slide-2 { 
+    background-image: linear-gradient(rgba(14,71,73,0.55), rgba(14,71,73,0.55)), url("/imgs/RainforestTour_MJ.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.slide-3 { 
+    background-image: linear-gradient(rgba(14,71,73,0.55), rgba(14,71,73,0.55)), url("/imgs/Sunset_MJ.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.slide-4 { 
+    background-image: linear-gradient(rgba(14,71,73,0.55), rgba(14,71,73,0.55)), url("/imgs/VolcanoResort_MJ.png");
+    background-size: cover;
+    background-position: center 25%;
+    background-repeat: no-repeat;
+}
+
+.card-color {
+    height: 130px;
+}
+
+.card-photo {
+    height: 150px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.btn-outline-teal {
+    background-color: #ffffff;
+    color: #0E4749;
+    border: 2px solid #0E4749;
+}
+
+.btn-outline-teal:hover {
+    background-color: #eeeeee;
+    color: #0E4749;
+}
+
+.section-alt {
+    background-color: #E4F1EF;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #E4F1EF;
+    color: #0E4749;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem #0e474940;
+}
+
+.trust-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border:#1B6B6F 1px solid;
+    background-color: #ffffff;
+    padding: 16px 20px;
+    color: #1C2B2B;
+}
+ 
+.trust-banner-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    background-color: #E4F1EF;
+    color: #0E4749;
+    font-weight: bold;
+}
+
+.resort-facts {
+    margin: 24px 0;
+    padding: 20px 0;
+    border-top: 1px solid #0e47491f;
+    border-bottom: 1px solid #0e47491f;
+}
+
+.fact-number {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0E4749;
+}
+
+.fact-label {
+    font-size: 13px;
+    color: #4C5C5D;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.resort-amenities {
+    padding-left: 20px;
+}
+
+.resort-amenities li {
+    padding: 4px 0;
+    font-size: 15px;
+}
+
